@@ -1,16 +1,57 @@
-# React + Vite
+# 🚀 AI Vision Suite - Object Detection App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, real-time object detection application built with Vite, React, and TensorFlow.js. Features both image upload detection and live webcam detection using the COCO-SSD model.
 
-Currently, two official plugins are available:
+![AI Vision Suite](https://img.shields.io/badge/AI-Vision%20Suite-blue)
+![React](https://img.shields.io/badge/React-18.2.0-61dafb)
+![TensorFlow.js](https://img.shields.io/badge/TensorFlow.js-4.2.0-orange)
+![Vite](https://img.shields.io/badge/Vite-5.0.0-646cff)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+### 🖼️ Image Detection
+- **Upload & Analyze**: Upload any image and detect multiple objects
+- **Bounding Boxes**: Visual bounding boxes with confidence scores
+- **Interactive Hover**: Hover over detected objects for highlighting
+- **Detailed Analysis**: Object lists with confidence percentages and coordinates
+- **Export Results**: Download detection results as text files
+- **High Accuracy**: Powered by COCO-SSD model with 80+ object categories
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+### 📹 Live Webcam Detection
+- **Real-time Processing**: Live object detection from webcam feed
+- **Custom Class Detection**: Detect specific object classes
+- **Event Monitoring**: Track multiple people, missing persons, and unauthorized objects
+- **Live Alerts**: Real-time notifications for detection events
+- **Smooth Performance**: Optimized for real-time processing
+- **Camera Selection**: Choose between multiple camera devices
 
-## Expanding the ESLint configuration
+### 🎯 Advanced Features
+- **Custom Class Selection**: Choose which objects to detect
+- **Real-time Visualization**: Live bounding boxes and labels
+- **Performance Optimized**: Efficient TensorFlow.js implementation
+- **Responsive Design**: Works on desktop and mobile devices
+- **Modern UI**: Dark theme with glassmorphism effects
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **Frontend**: React 18, Vite 5
+- **AI/ML**: TensorFlow.js, COCO-SSD Model
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **Routing**: React Router DOM
+- **Webcam**: React Webcam
+- **State Management**: React Context API
+
+## 🚀 Quick Start
+
+### Prerequisites
+- Node.js (v16 or higher)
+- npm or yarn
+- Modern web browser with camera access (for webcam features)
+
+### Installation
+
+1. **Clone the repository**
+```bash
+git clone https://github.com/Mohsinwaheed99/object-detection-app.git
+cd object-detection-app

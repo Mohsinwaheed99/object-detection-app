@@ -1,7 +1,6 @@
-// components/Layout.jsx
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Camera, Video, Home, Sparkles } from 'lucide-react';
+import { Camera, Video, Home, Sparkles, Github } from 'lucide-react';
 
 const Layout = ({ children }) => {
   const location = useLocation();
@@ -110,8 +109,22 @@ const Layout = ({ children }) => {
                 AI Vision Suite • Powered by TensorFlow.js & COCO-SSD
               </span>
             </div>
-            <div className="text-slate-500 text-sm">
-              Real-time object detection for images and webcam
+            
+            <div className="flex items-center gap-6">
+              <div className="text-slate-500 text-sm">
+                Real-time object detection for images and webcam
+              </div>
+              
+              {/* GitHub Repository Link */}
+              <a
+                href="https://github.com/Mohsinwaheed99/object-detection-app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 px-4 py-2 bg-slate-700/50 hover:bg-slate-600/50 text-slate-300 hover:text-white rounded-xl transition-all font-semibold border border-slate-600/50 hover:border-slate-500/50 backdrop-blur-sm group"
+              >
+                <Github className="w-4 h-4 group-hover:scale-110 transition-transform" />
+                <span className="text-sm">GitHub Repo</span>
+              </a>
             </div>
           </div>
         </div>
