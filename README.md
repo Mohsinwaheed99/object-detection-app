@@ -6,6 +6,11 @@ A modern, real-time object detection application built with Vite, React, and Ten
 ![React](https://img.shields.io/badge/React-18.2.0-61dafb)
 ![TensorFlow.js](https://img.shields.io/badge/TensorFlow.js-4.2.0-orange)
 ![Vite](https://img.shields.io/badge/Vite-5.0.0-646cff)
+![Netlify](https://img.shields.io/badge/Netlify-Deployed-00C7B7)
+
+## 🌐 Live Demo
+
+**Try it now:** [https://object-detection-app-react.netlify.app/](https://object-detection-app-react.netlify.app/)
 
 ## ✨ Features
 
@@ -41,6 +46,7 @@ A modern, real-time object detection application built with Vite, React, and Ten
 - **Routing**: React Router DOM
 - **Webcam**: React Webcam
 - **State Management**: React Context API
+- **Deployment**: Netlify
 
 ## 🚀 Quick Start
 
