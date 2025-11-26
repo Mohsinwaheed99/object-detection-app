@@ -114,7 +114,7 @@ const ClassSelectionComponent = ({ onClassesSelected = () => {}, onNext = () => 
             )}
           </div>
 
-          <div className="p-6 border-t border-slate-700 bg-slate-700/30 flex gap-3">
+          <div className="p-6 border-t border-slate-700 bg-slate-700/30 flex gap-3 flex-wrap">
             <button
               onClick={() => setSelectedClasses(new Set())}
               className="flex items-center justify-center gap-2 px-6 py-3 bg-slate-700 hover:bg-slate-600 text-white rounded-lg transition-all border border-slate-600 hover:border-slate-500 font-medium"

@@ -161,7 +161,6 @@ const ImageObjectDetection = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 py-8 px-4">
       <div className="max-w-7xl mx-auto">
-        {/* Header */}
         <div className="text-center mb-8">
           <div className="inline-flex items-center gap-3 bg-slate-800/50 backdrop-blur-sm rounded-2xl px-6 py-4 border border-slate-700/50 mb-6">
             <div className="p-3 bg-gradient-to-r from-purple-500 to-pink-500 rounded-xl">
@@ -178,7 +177,6 @@ const ImageObjectDetection = () => {
           </div>
         </div>
 
-        {/* Model Status */}
         {modelError && (
           <div className="bg-red-500/10 border border-red-500/30 rounded-2xl p-6 mb-8 backdrop-blur-sm">
             <div className="flex items-center gap-4">
@@ -197,7 +195,6 @@ const ImageObjectDetection = () => {
           </div>
         )}
 
-        {/* Upload Section */}
         <div className="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 mb-8 border border-slate-700/50 shadow-2xl">
           <div className="flex flex-col lg:flex-row gap-6 items-center justify-between">
             <div className="flex-1">
@@ -262,10 +259,8 @@ const ImageObjectDetection = () => {
           )}
         </div>
 
-        {/* Results Section */}
         {image && (
           <div className="grid grid-cols-1 xl:grid-cols-2 gap-8">
-            {/* Image with Detection Overlay */}
             <div className="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-6 border border-slate-700/50 shadow-2xl">
               <div className="flex items-center gap-3 mb-6">
                 <div className="p-2 bg-gradient-to-r from-purple-500 to-pink-500 rounded-lg">
@@ -300,7 +295,6 @@ const ImageObjectDetection = () => {
               </div>
             </div>
 
-            {/* Detected Objects List */}
             <div className="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-6 border border-slate-700/50 shadow-2xl">
               <div className="flex items-center justify-between mb-6">
                 <div className="flex items-center gap-3">
@@ -358,7 +352,6 @@ const ImageObjectDetection = () => {
                     ))}
                   </div>
 
-                  {/* Summary */}
                   <div className="mt-6 p-4 bg-slate-700/30 rounded-xl border border-slate-600/30">
                     <h4 className="font-semibold text-white mb-3 text-lg">Detection Summary</h4>
                     <div className="grid grid-cols-3 gap-4 text-sm">
@@ -395,7 +388,6 @@ const ImageObjectDetection = () => {
           </div>
         )}
 
-        {/* Instructions */}
         {!image && (
           <div className="bg-gradient-to-r from-blue-500/10 to-cyan-500/10 border border-blue-500/20 rounded-2xl p-8 mt-8 backdrop-blur-sm">
             <h3 className="text-2xl font-bold text-white mb-4 flex items-center gap-3">
